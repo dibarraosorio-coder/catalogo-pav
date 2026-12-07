@@ -41,6 +41,7 @@
       --btn-hover: rgba(229,222,206,0.1);
       --btn-text: #E5DECE;
       --modal-bg: rgba(18,30,24,0.98);
+      --option-bg: #121E18;
       --modal-overlay: rgba(11,20,17,0.9);
       --modal-info-bg: rgba(0,0,0,0.2);
       --modal-close-bg: rgba(26,44,35,.8);
@@ -85,6 +86,7 @@
       --btn-hover: #BDB2A0;
       --btn-text: #2d2822;
       --modal-bg: #EAE2D2;
+      --option-bg: #F5F0E6;
       --modal-overlay: rgba(45, 40, 34, 0.75);
       --modal-info-bg: #E2D8C6;
       --modal-close-bg: #F5F0E6;
@@ -97,7 +99,7 @@
       --accent-glow: rgba(174, 138, 119, 0.22);
     }
 
-    /* 3. PALETA VERDE PASTEL (Corporativa) */
+    /* 3. PALETA VERDE PASTEL (Parque) */
     body.theme-green {
       --bg-body: #EEF6F0;
       --bg-gradient: linear-gradient(145deg, #F2F8F4 0%, #E3EFE7 100%);
@@ -127,6 +129,7 @@
       --btn-hover: #CDE4D5;
       --btn-text: #14452F;
       --modal-bg: #EEF6F0;
+      --option-bg: #FFFFFF;
       --modal-overlay: rgba(20, 69, 47, 0.75);
       --modal-info-bg: #E3EFE7;
       --modal-close-bg: #FFFFFF;
@@ -169,6 +172,7 @@
       --btn-hover: #D1D5DB;
       --btn-text: #374151;
       --modal-bg: #F3F4F6;
+      --option-bg: #FFFFFF;
       --modal-overlay: rgba(55, 65, 81, 0.75);
       --modal-info-bg: #E5E7EB;
       --modal-close-bg: #FFFFFF;
@@ -211,6 +215,7 @@
       --btn-hover: #BAE6FD;
       --btn-text: #0C4A6E;
       --modal-bg: #F0F9FF;
+      --option-bg: #FFFFFF;
       --modal-overlay: rgba(12, 74, 110, 0.75);
       --modal-info-bg: #E0F2FE;
       --modal-close-bg: #FFFFFF;
@@ -253,6 +258,7 @@
       --btn-hover: #FBCFE8;
       --btn-text: #831843;
       --modal-bg: #FDF2F8;
+      --option-bg: #FFFFFF;
       --modal-overlay: rgba(131, 24, 67, 0.75);
       --modal-info-bg: #FCE7F3;
       --modal-close-bg: #FFFFFF;
@@ -266,102 +272,105 @@
     }
 
     /* =========================================
-       12 PALETAS ADICIONALES (BASE PASTEL, CLARAS Y OSCURAS)
+       10 PALETAS INNOVADORAS (TEXTURAS, GLASS, NEUMORFISMO Y ANIMACIONES)
        ========================================= */
 
-    /* --- BASE PASTEL --- */
-    body[data-theme="pastel-blue"] {
-      --bg: #F0F7FA; --surface: #FFFFFF; --surface2: #E1EFF6; --border: #C4DFED; --border-light: #DDF0F9;
-      --text: #2C3E50; --text-muted: #5C738A; --text-tertiary: #85A0B7;
-      --accent: #5CA4D3; --accent-hover: #4A8CBA; --accent-glow: rgba(92, 164, 211, 0.2); --on-accent: #FFFFFF;
-      --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #f87171;
-    }
-
-    body[data-theme="pastel-green"] {
-      --bg: #F2FBF5; --surface: #FFFFFF; --surface2: #E6F4EA; --border: #CDE2D4; --border-light: #E1EFE6;
-      --text: #2D4035; --text-muted: #60796B; --text-tertiary: #8AA497;
-      --accent: #50A775; --accent-hover: #3D8C5F; --accent-glow: rgba(80, 167, 117, 0.2); --on-accent: #FFFFFF;
+    /* 1. CRISTAL ÁRTICO */
+    body[data-theme="arctic-glass"] {
+      --bg: #E6F2FF; --surface: rgba(255, 255, 255, 0.68); --surface2: rgba(255, 255, 255, 0.52);
+      --border: rgba(255, 255, 255, 0.75); --border-light: rgba(0, 122, 255, 0.14);
+      --text: #0F172A; --text-muted: #475569; --option-bg: #FFFFFF;
+      --accent: #007AFF; --accent-hover: #0062CC; --accent-glow: rgba(0, 122, 255, 0.22); --on-accent: #FFFFFF;
       --sys-green: #10b981; --sys-yellow: #f59e0b; --sys-red: #ef4444;
     }
 
-    /* --- CLARAS INNOVADORAS --- */
-    body[data-theme="lavender"] {
-      --bg: #F5F3FF; --surface: #FFFFFF; --surface2: #EDE9FE; --border: #DDD6FE; --border-light: #EFEAFF;
-      --text: #2E1065; --text-muted: #5E4A85; --text-tertiary: #8E7CB5;
-      --accent: #7C3AED; --accent-hover: #6D28D9; --accent-glow: rgba(124, 58, 237, 0.2); --on-accent: #FFFFFF;
-      --sys-green: #10b981; --sys-yellow: #f59e0b; --sys-red: #e11d48;
+    /* 2. BLUEPRINT INDUSTRIAL */
+    body[data-theme="blueprint-industrial"] {
+      --bg: #F7F8FA; --surface: #FFFFFF; --surface2: #EEF1F6;
+      --border: #1E293B; --border-light: #CBD5E1;
+      --text: #111827; --text-muted: #4B5563; --option-bg: #FFFFFF;
+      --accent: #FF5A1F; --accent-hover: #E0430B; --accent-glow: rgba(255, 90, 31, 0.22); --on-accent: #FFFFFF;
+      --sys-green: #16a34a; --sys-yellow: #d97706; --sys-red: #dc2626;
     }
 
-    body[data-theme="terracotta"] {
-      --bg: #FAF5F0; --surface: #FFFFFF; --surface2: #F3E7DD; --border: #E4CEBD; --border-light: #F1E4D8;
-      --text: #3A261E; --text-muted: #735345; --text-tertiary: #A28273;
-      --accent: #C85A32; --accent-hover: #A94724; --accent-glow: rgba(200, 90, 50, 0.2); --on-accent: #FFFFFF;
-      --sys-green: #2d8a68; --sys-yellow: #d97706; --sys-red: #dc2626;
+    /* 3. CERÁMICA MATE */
+    body[data-theme="matte-ceramic"] {
+      --bg: #ECEEF2; --surface: #ECEEF2; --surface2: #E4E7EC;
+      --border: rgba(255, 255, 255, 0.65); --border-light: rgba(176, 179, 188, 0.35);
+      --text: #1E293B; --text-muted: #526071; --option-bg: #ECEEF2;
+      --accent: #0D9488; --accent-hover: #0F766E; --accent-glow: rgba(13, 148, 136, 0.22); --on-accent: #FFFFFF;
+      --sys-green: #059669; --sys-yellow: #d97706; --sys-red: #dc2626;
     }
 
-    body[data-theme="sand-cobalt"] {
-      --bg: #F6F2EA; --surface: #FFFFFF; --surface2: #ECE6DA; --border: #D9CFC0; --border-light: #ECE5D9;
-      --text: #1F2430; --text-muted: #555E70; --text-tertiary: #8891A3;
-      --accent: #2447C5; --accent-hover: #1B369A; --accent-glow: rgba(36, 71, 197, 0.18); --on-accent: #FFFFFF;
-      --sys-green: #15803d; --sys-yellow: #d97706; --sys-red: #dc2626;
+    /* 4. SOLSTICIO VIVO */
+    body[data-theme="living-solstice"] {
+      --bg: #FFF4EC; --surface: rgba(255, 255, 255, 0.78); --surface2: rgba(255, 255, 255, 0.6);
+      --border: rgba(99, 102, 241, 0.22); --border-light: rgba(99, 102, 241, 0.12);
+      --text: #1E1B4B; --text-muted: #5B5884; --option-bg: #FFFFFF;
+      --accent: #6366F1; --accent-hover: #4F46E5; --accent-glow: rgba(99, 102, 241, 0.22); --on-accent: #FFFFFF;
+      --sys-green: #10b981; --sys-yellow: #f59e0b; --sys-red: #ef4444;
     }
 
-    body[data-theme="peach-graphite"] {
-      --bg: #FFF6F0; --surface: #FFFFFF; --surface2: #FDEAE0; --border: #F6D2C1; --border-light: #FCE3D6;
-      --text: #2B2D42; --text-muted: #5C6078; --text-tertiary: #8D92A8;
-      --accent: #DF6449; --accent-hover: #C54E34; --accent-glow: rgba(223, 100, 73, 0.2); --on-accent: #FFFFFF;
-      --sys-green: #16a34a; --sys-yellow: #ea580c; --sys-red: #dc2626;
+    /* 5. MATCHA & PAPEL WASHI */
+    body[data-theme="matcha-washi"] {
+      --bg: #F4F3EE; --surface: rgba(255, 255, 255, 0.85); --surface2: #EAE8DF;
+      --border: #DDDAD0; --border-light: #E8E6DC;
+      --text: #2B332C; --text-muted: #5E6B5F; --option-bg: #F4F3EE;
+      --accent: #4A7C59; --accent-hover: #3A6347; --accent-glow: rgba(74, 124, 89, 0.2); --on-accent: #FFFFFF;
+      --sys-green: #16a34a; --sys-yellow: #ca8a04; --sys-red: #dc2626;
     }
 
-    body[data-theme="ivory-burgundy"] {
-      --bg: #FBF9F6; --surface: #FFFFFF; --surface2: #F5ECEF; --border: #E5CFD6; --border-light: #F3E6EA;
-      --text: #2B1920; --text-muted: #6B4C57; --text-tertiary: #9E7F8A;
-      --accent: #9F1239; --accent-hover: #830E2E; --accent-glow: rgba(159, 18, 57, 0.18); --on-accent: #FFFFFF;
-      --sys-green: #15803d; --sys-yellow: #d97706; --sys-red: #dc2626;
-    }
-
-    /* --- OSCURAS INNOVADORAS --- */
-    body[data-theme="obsidian-amber"] {
-      --bg: #121214; --surface: #1C1C20; --surface2: #26262C; --border: #383842; --border-light: rgba(245, 158, 11, 0.16);
-      --text: #F4F4F5; --text-muted: #A1A1AA; --text-tertiary: #71717A;
-      --accent: #F59E0B; --accent-hover: #D97706; --accent-glow: rgba(245, 158, 11, 0.24); --on-accent: #121214;
+    /* 6. AURORA BOREAL */
+    body[data-theme="aurora-boreal"] {
+      --bg: #070B14; --surface: rgba(15, 23, 42, 0.72); --surface2: rgba(30, 41, 59, 0.68);
+      --border: rgba(148, 163, 184, 0.22); --border-light: rgba(56, 189, 248, 0.18);
+      --text: #F1F5F9; --text-muted: #94A3B8; --option-bg: #0F172A;
+      --accent: #38BDF8; --accent-hover: #0EA5E9; --accent-glow: rgba(56, 189, 248, 0.26); --on-accent: #070B14;
       --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #f87171;
     }
 
-    body[data-theme="graphite-teal"] {
-      --bg: #0D1117; --surface: #161B22; --surface2: #21262D; --border: #30363D; --border-light: rgba(45, 212, 191, 0.15);
-      --text: #E6EDF3; --text-muted: #8B949E; --text-tertiary: #6E7681;
-      --accent: #2DD4BF; --accent-hover: #14B8A6; --accent-glow: rgba(45, 212, 191, 0.22); --on-accent: #0D1117;
+    /* 7. FIBRA DE CARBONO & LIMA */
+    body[data-theme="carbon-lime"] {
+      --bg: #0E1012; --surface: #171A1E; --surface2: #1F242A;
+      --border: #2A3038; --border-light: rgba(163, 230, 53, 0.14);
+      --text: #F8FAFC; --text-muted: #9CA3AF; --option-bg: #171A1E;
+      --accent: #A3E635; --accent-hover: #84CC16; --accent-glow: rgba(163, 230, 53, 0.3); --on-accent: #0E1012;
+      --sys-green: #a3e635; --sys-yellow: #facc15; --sys-red: #f87171;
+    }
+
+    /* 8. CYBER-VIDRIO HOLOGRÁFICO */
+    body[data-theme="cyber-holo"] {
+      --bg: #0B0A16; --surface: rgba(22, 20, 42, 0.78); --surface2: rgba(34, 30, 64, 0.8);
+      --border: rgba(34, 211, 238, 0.28); --border-light: rgba(232, 121, 249, 0.2);
+      --text: #F5F3FF; --text-muted: #A5A1C8; --option-bg: #16142A;
+      --accent: #22D3EE; --accent-hover: #E879F9; --accent-glow: rgba(232, 121, 249, 0.28); --on-accent: #0B0A16;
+      --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #fb7185;
+    }
+
+    /* 9. RADAR LOGÍSTICO */
+    body[data-theme="logistics-radar"] {
+      --bg: #090F1A; --surface: #10192B; --surface2: #162238;
+      --border: #1E3252; --border-light: rgba(6, 182, 212, 0.22);
+      --text: #E2E8F0; --text-muted: #7E93B0; --option-bg: #10192B;
+      --accent: #3B82F6; --accent-hover: #06B6D4; --accent-glow: rgba(6, 182, 212, 0.28); --on-accent: #FFFFFF;
       --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #f87171;
     }
 
-    body[data-theme="plum-rosegold"] {
-      --bg: #16111B; --surface: #211929; --surface2: #2C2237; --border: #423352; --border-light: rgba(232, 121, 169, 0.16);
-      --text: #F5EEF8; --text-muted: #B6A2C4; --text-tertiary: #816D91;
-      --accent: #E879A9; --accent-hover: #DB5C94; --accent-glow: rgba(232, 121, 169, 0.24); --on-accent: #16111B;
-      --sys-green: #4ade80; --sys-yellow: #facc15; --sys-red: #fb7185;
-    }
-
-    body[data-theme="pine-copper"] {
-      --bg: #0E1614; --surface: #162320; --surface2: #1F302C; --border: #2F4741; --border-light: rgba(222, 139, 82, 0.16);
-      --text: #EDF5F2; --text-muted: #9CB5AE; --text-tertiary: #68827B;
-      --accent: #DE8B52; --accent-hover: #C9753B; --accent-glow: rgba(222, 139, 82, 0.24); --on-accent: #0E1614;
+    /* 10. VOLCÁN & BRASAS */
+    body[data-theme="volcano-embers"] {
+      --bg: #110D0C; --surface: #1C1614; --surface2: #261D1A;
+      --border: #3B2B25; --border-light: rgba(249, 115, 22, 0.2);
+      --text: #FAF5F0; --text-muted: #B59E94; --option-bg: #1C1614;
+      --accent: #F97316; --accent-hover: #EA580C; --accent-glow: rgba(249, 115, 22, 0.28); --on-accent: #110D0C;
       --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #f87171;
     }
 
-    body[data-theme="indigo-coral"] {
-      --bg: #111322; --surface: #1B1E34; --surface2: #252946; --border: #383E66; --border-light: rgba(255, 107, 107, 0.16);
-      --text: #EEF0FF; --text-muted: #A0A7CE; --text-tertiary: #6E76A3;
-      --accent: #FF6B6B; --accent-hover: #F25252; --accent-glow: rgba(255, 107, 107, 0.24); --on-accent: #111322;
-      --sys-green: #34d399; --sys-yellow: #fbbf24; --sys-red: #f87171;
-    }
-
-    /* Puente semántico exclusivo para las 12 paletas adicionales (no afecta a las 6 originales) */
+    /* Puente semántico exclusivo para las 10 paletas innovadoras (conserva intactas las 6 originales) */
     body.palette-ext {
       --bg-body: var(--bg);
-      --bg-gradient: linear-gradient(145deg, var(--bg) 0%, var(--surface2) 100%);
+      --bg-gradient: var(--bg);
       --header-bg: var(--surface2);
-      --header-bg-solid: color-mix(in srgb, var(--surface) 94%, transparent);
+      --header-bg-solid: color-mix(in srgb, var(--option-bg) 88%, transparent);
       --header-title: var(--text);
       --header-shadow: none;
       --text-main: var(--text);
@@ -384,10 +393,10 @@
       --btn-bg: var(--surface);
       --btn-hover: var(--surface2);
       --btn-text: var(--text);
-      --modal-bg: var(--surface);
-      --modal-overlay: rgba(15, 23, 42, 0.75);
+      --modal-bg: var(--option-bg);
+      --modal-overlay: rgba(15, 23, 42, 0.72);
       --modal-info-bg: var(--surface2);
-      --modal-close-bg: var(--surface);
+      --modal-close-bg: var(--option-bg);
       --modal-close-hover: var(--sys-red);
       --stock-online: var(--sys-green);
       --neon-yellow: var(--sys-yellow);
@@ -404,7 +413,7 @@
     }
 
     select option, select optgroup {
-      background-color: var(--modal-bg);
+      background-color: var(--option-bg);
       color: var(--text-main);
     }
 
@@ -518,7 +527,7 @@
 
     /* SELECTOR DESPLEGABLE DE PALETAS */
     #theme-selector {
-      height: 44px; min-width: 175px; max-width: 220px; padding: 0 12px;
+      height: 44px; min-width: 185px; max-width: 230px; padding: 0 12px;
       border: 1px solid var(--input-border); border-radius: 8px;
       background: var(--input-bg); color: var(--text-main);
       font-family: 'Nunito', sans-serif; font-size: 0.82rem; font-weight: 700;
@@ -689,7 +698,7 @@
     body.palette-ext .skeleton { background: linear-gradient(90deg, transparent 25%, var(--accent-glow) 50%, transparent 75%); background-size: 400% 100%; }
     @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
-    /* ESTILOS DE LOS BOTONES "VER DETALLE" Y "COMPARAR" REFINADOS */
+    /* ESTILOS DE LOS BOTONES "VER DETALLE" Y "COMPARAR" */
     .card-hover-overlay { position: absolute; inset: 0; transition: background .3s; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; opacity: 0; z-index: 20; }
     .product-card:hover .card-hover-overlay { opacity: 1; background: var(--card-overlay); backdrop-filter: blur(2px); }
     
@@ -750,6 +759,194 @@
     }
     .product-card:hover .no-photo-placeholder {
         transform: scale(0.65) !important; 
+    }
+
+    /* =========================================
+       EFECTOS VISUALES ESPECIALES (10 PALETAS INNOVADORAS)
+       ========================================= */
+    @keyframes solsticeShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    @keyframes auroraFloat { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(3%, -3%) scale(1.06); } }
+    @keyframes holoBorder { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    @keyframes radarPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.45); } 50% { box-shadow: 0 0 14px 2px rgba(6, 182, 212, 0.28); } }
+
+    /* 1. Cristal Ártico: degradado hielo + blur 16px + brillo especular superior */
+    body[data-theme="arctic-glass"] {
+      background: linear-gradient(135deg, #E6F2FF 0%, #EEF4FF 50%, #F4F0FF 100%);
+      background-attachment: fixed;
+    }
+    body[data-theme="arctic-glass"] header { background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.85); }
+    body[data-theme="arctic-glass"] .product-card,
+    body[data-theme="arctic-glass"] .bento-card {
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 8px 28px rgba(0, 122, 255, 0.08);
+    }
+
+    /* 2. Blueprint Industrial: micro-trama de puntos 20px + sombra sólida 3px 3px 0 + hundimiento al clic */
+    body[data-theme="blueprint-industrial"] {
+      background-color: #F7F8FA;
+      background-image: radial-gradient(rgba(15, 23, 42, 0.16) 1px, transparent 1px);
+      background-size: 20px 20px;
+      background-attachment: fixed;
+    }
+    body[data-theme="blueprint-industrial"] header { background: rgba(255, 255, 255, 0.88); border-bottom: 2px solid #1E293B; }
+    body[data-theme="blueprint-industrial"] .product-card,
+    body[data-theme="blueprint-industrial"] .bento-card {
+      border: 1.5px solid #1E293B;
+      box-shadow: 3px 3px 0 #1E293B;
+    }
+    body[data-theme="blueprint-industrial"] .icon-btn,
+    body[data-theme="blueprint-industrial"] .action-btn,
+    body[data-theme="blueprint-industrial"] .view-btn,
+    body[data-theme="blueprint-industrial"] .comp-btn,
+    body[data-theme="blueprint-industrial"] .btn-share-modal {
+      border: 1.5px solid #1E293B;
+      box-shadow: 3px 3px 0 #1E293B;
+    }
+    body[data-theme="blueprint-industrial"] .icon-btn:active,
+    body[data-theme="blueprint-industrial"] .action-btn:active,
+    body[data-theme="blueprint-industrial"] .view-btn:active,
+    body[data-theme="blueprint-industrial"] .comp-btn:active,
+    body[data-theme="blueprint-industrial"] .btn-share-modal:active {
+      transform: translate(2px, 2px) !important;
+      box-shadow: 1px 1px 0 #1E293B !important;
+    }
+
+    /* 3. Cerámica Mate: neumorfismo táctil + inputs hundidos inset */
+    body[data-theme="matte-ceramic"] {
+      background: #ECEEF2;
+    }
+    body[data-theme="matte-ceramic"] header { background: #ECEEF2; box-shadow: 0 4px 14px rgba(176, 179, 188, 0.35); }
+    body[data-theme="matte-ceramic"] .product-card,
+    body[data-theme="matte-ceramic"] .bento-card,
+    body[data-theme="matte-ceramic"] .icon-btn,
+    body[data-theme="matte-ceramic"] .action-btn {
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: -6px -6px 14px rgba(255, 255, 255, 0.9), 6px 6px 14px rgba(176, 179, 188, 0.45);
+    }
+    body[data-theme="matte-ceramic"] #searchInput,
+    body[data-theme="matte-ceramic"] #theme-selector,
+    body[data-theme="matte-ceramic"] .dropdown-header {
+      background: #ECEEF2;
+      border-color: transparent;
+      box-shadow: inset 3px 3px 6px rgba(176, 179, 188, 0.45), inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+    }
+
+    /* 4. Solsticio Vivo: gradiente animado 18s + paneles blancos semitransparentes */
+    body[data-theme="living-solstice"] {
+      background: linear-gradient(125deg, #FFF4EC, #F3ECFF, #EBF8FF, #FFF4EC);
+      background-size: 300% 300%;
+      animation: solsticeShift 18s ease infinite;
+    }
+    body[data-theme="living-solstice"] header { background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(12px); }
+    body[data-theme="living-solstice"] .product-card,
+    body[data-theme="living-solstice"] .bento-card {
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* 5. Matcha & Papel Washi: grano orgánico SVG 3% + sombras flotantes cálidas */
+    body[data-theme="matcha-washi"] {
+      background-color: #F4F3EE;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='washi'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23washi)' opacity='0.03'/%3E%3C/svg%3E");
+    }
+    body[data-theme="matcha-washi"] .product-card:hover {
+      box-shadow: 0 14px 28px -6px rgba(107, 94, 71, 0.18), 0 6px 12px -4px rgba(74, 124, 89, 0.12);
+    }
+
+    /* 6. Aurora Boreal: dark glass blur 18px + 2 halos difusos esmeralda/violeta */
+    body[data-theme="aurora-boreal"] {
+      background: #070B14;
+    }
+    body[data-theme="aurora-boreal"]::before {
+      background:
+        radial-gradient(circle at 18% 25%, rgba(16, 185, 129, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 82% 75%, rgba(139, 92, 246, 0.24) 0%, transparent 45%);
+      animation: auroraFloat 14s ease-in-out infinite alternate;
+    }
+    body[data-theme="aurora-boreal"] header { background: rgba(15, 23, 42, 0.52); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(148, 163, 184, 0.16); }
+    body[data-theme="aurora-boreal"] .product-card,
+    body[data-theme="aurora-boreal"] .bento-card {
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+
+    /* 7. Fibra de Carbono & Lima: patrón diagonal micro-carbono + glow ácido en hover/focus */
+    body[data-theme="carbon-lime"] {
+      background-color: #0E1012;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 2px, transparent 6px),
+        repeating-linear-gradient(-45deg, rgba(0,0,0,0.3) 0px, rgba(0,0,0,0.3) 2px, transparent 2px, transparent 6px);
+      background-attachment: fixed;
+    }
+    body[data-theme="carbon-lime"] .product-card:hover,
+    body[data-theme="carbon-lime"] #searchInput:focus,
+    body[data-theme="carbon-lime"] #theme-selector:focus,
+    body[data-theme="carbon-lime"] .icon-btn:hover,
+    body[data-theme="carbon-lime"] .action-btn:hover {
+      border-color: #A3E635 !important;
+      box-shadow: 0 0 18px rgba(163, 230, 53, 0.34) !important;
+    }
+
+    /* 8. Cyber-Vidrio Holográfico: vidrio oscuro + bordes iridiscentes animados cian a magenta */
+    body[data-theme="cyber-holo"] {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(34,211,238,0.12), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(232,121,249,0.14), transparent 45%),
+        #0B0A16;
+      background-attachment: fixed;
+    }
+    body[data-theme="cyber-holo"] header { background: rgba(22, 20, 42, 0.6); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(34, 211, 238, 0.25); }
+    body[data-theme="cyber-holo"] .product-card,
+    body[data-theme="cyber-holo"] .bento-card {
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    }
+    body[data-theme="cyber-holo"] .view-btn,
+    body[data-theme="cyber-holo"] .comp-run:not(:disabled) {
+      background: linear-gradient(90deg, #22D3EE, #E879F9, #22D3EE);
+      background-size: 200% 200%;
+      animation: holoBorder 4s linear infinite;
+      color: #0B0A16;
+    }
+    body[data-theme="cyber-holo"] #searchInput:focus,
+    body[data-theme="cyber-holo"] #theme-selector:focus,
+    body[data-theme="cyber-holo"] .custom-dropdown.open .dropdown-header {
+      border-color: #E879F9;
+      box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.4), 0 0 18px rgba(232, 121, 249, 0.38);
+    }
+
+    /* 9. Radar Logístico: cuadrícula técnica 24px + línea superior luminosa 2px + pulso en badges */
+    body[data-theme="logistics-radar"] {
+      background-color: #090F1A;
+      background-image:
+        linear-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      background-attachment: fixed;
+    }
+    body[data-theme="logistics-radar"] .product-card,
+    body[data-theme="logistics-radar"] .bento-card {
+      border-top: 2px solid #06B6D4;
+      box-shadow: 0 -2px 14px rgba(6, 182, 212, 0.16), 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    body[data-theme="logistics-radar"] .last-updated {
+      animation: radarPulse 2.4s ease-in-out infinite;
+    }
+
+    /* 10. Volcán & Brasas: grano basalto oscuro + sombras cobrizas + destello shimmer diagonal */
+    body[data-theme="volcano-embers"] {
+      background-color: #110D0C;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='basalt'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23basalt)' opacity='0.06'/%3E%3C/svg%3E");
+    }
+    body[data-theme="volcano-embers"] .product-card,
+    body[data-theme="volcano-embers"] .bento-card {
+      box-shadow: 0 10px 26px rgba(249, 115, 22, 0.12), 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+    body[data-theme="volcano-embers"] .product-card::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 3;
+      background: linear-gradient(115deg, transparent 30%, rgba(249, 115, 22, 0.18) 50%, transparent 70%);
+      transform: translateX(-120%); transition: transform 0.65s ease;
+    }
+    body[data-theme="volcano-embers"] .product-card:hover::after {
+      transform: translateX(120%);
     }
 
     /* =========================================
@@ -972,8 +1169,10 @@
     @media print {
       body, header, .product-card, .bento-card {
         background: #ffffff !important;
+        background-image: none !important;
         color: #000000 !important;
         box-shadow: none !important;
+        animation: none !important;
       }
       .controls-container, .back-to-top, .compare-floating-bar, .toast-notification {
         display: none !important;
@@ -1028,23 +1227,19 @@
                   <option value="theme-blue">Pastel Azul</option>
                   <option value="theme-pink">Pastel Rosa</option>
               </optgroup>
-              <optgroup label="Base Pastel">
-                  <option value="pastel-blue">Azul Pastel</option>
-                  <option value="pastel-green">Verde Pastel</option>
+              <optgroup label="Claras Innovadoras (Texturas y Efectos)">
+                  <option value="arctic-glass">Cristal Ártico</option>
+                  <option value="blueprint-industrial">Blueprint Industrial</option>
+                  <option value="matte-ceramic">Cerámica Mate</option>
+                  <option value="living-solstice">Solsticio Vivo</option>
+                  <option value="matcha-washi">Matcha &amp; Papel Washi</option>
               </optgroup>
-              <optgroup label="Claras Innovadoras">
-                  <option value="lavender">Lavanda Digital</option>
-                  <option value="terracotta">Terracota Nórdica</option>
-                  <option value="sand-cobalt">Arena &amp; Cobalto</option>
-                  <option value="peach-graphite">Durazno &amp; Grafito</option>
-                  <option value="ivory-burgundy">Marfil &amp; Borgoña</option>
-              </optgroup>
-              <optgroup label="Oscuras Innovadoras">
-                  <option value="obsidian-amber">Obsidiana &amp; Ámbar</option>
-                  <option value="graphite-teal">Grafito &amp; Turquesa</option>
-                  <option value="plum-rosegold">Ciruela &amp; Oro Rosa</option>
-                  <option value="pine-copper">Pino Nocturno &amp; Cobre</option>
-                  <option value="indigo-coral">Índigo Tokio &amp; Coral</option>
+              <optgroup label="Oscuras Innovadoras (Texturas y Efectos)">
+                  <option value="aurora-boreal">Aurora Boreal</option>
+                  <option value="carbon-lime">Fibra de Carbono &amp; Lima</option>
+                  <option value="cyber-holo">Cyber-Vidrio Holográfico</option>
+                  <option value="logistics-radar">Radar Logístico</option>
+                  <option value="volcano-embers">Volcán &amp; Brasas</option>
               </optgroup>
           </select>
           
@@ -1258,7 +1453,7 @@
             <button class="modal-close" onclick="closeChangelogModal()" title="Cerrar">✕</button>
             <h2 class="modal-desc-large" style="margin-bottom: 24px;">Últimas Mejoras</h2>
             <ul class="changelog-list">
-                <li><strong>18 Paletas de Colores Disponibles:</strong> Se conservaron las 6 paletas originales y la tipografía del catálogo, agregando 12 temas adicionales (pastel, claros modernos y oscuros) desde el nuevo selector desplegable.</li>
+                <li><strong>16 Paletas con Texturas y Efectos:</strong> Se conservaron las 6 paletas originales y la tipografía del catálogo, sumando las 10 paletas innovadoras con glassmorphism, neumorfismo, tramas técnicas, texturas SVG y animaciones.</li>
                 <li><strong>Cabecera Corporativa:</strong> Logo fijo a la izquierda y adaptación responsiva en pantallas móviles.</li>
                 <li><strong>Lógica Estricta de Fotos:</strong> Si un producto tiene Stock 0 y no tiene foto, se oculta completamente. Si tiene Stock (mayor a 0) pero aún no le subes foto, mostrará el sello "IMAGEN EN PREPARACIÓN".</li>
             </ul>
@@ -1279,17 +1474,16 @@ function safeGetSession(key) { try { return sessionStorage.getItem(key); } catch
 function safeSetSession(key, val) { try { sessionStorage.setItem(key, val); } catch(e) {} }
 
 // =========================================
-// GESTOR DE TEMAS (6 ORIGINALES + 12 ADICIONALES)
+// GESTOR DE TEMAS (6 ORIGINALES + 10 INNOVADORAS)
 // =========================================
 const ThemeManager = {
     storageKey: 'theme',
     originalThemes: ['dark', 'light', 'theme-green', 'theme-gray', 'theme-blue', 'theme-pink'],
     extThemes: [
-        'pastel-blue', 'pastel-green',
-        'lavender', 'terracotta', 'sand-cobalt', 'peach-graphite', 'ivory-burgundy',
-        'obsidian-amber', 'graphite-teal', 'plum-rosegold', 'pine-copper', 'indigo-coral'
+        'arctic-glass', 'blueprint-industrial', 'matte-ceramic', 'living-solstice', 'matcha-washi',
+        'aurora-boreal', 'carbon-lime', 'cyber-holo', 'logistics-radar', 'volcano-embers'
     ],
-    extDarkThemes: ['obsidian-amber', 'graphite-teal', 'plum-rosegold', 'pine-copper', 'indigo-coral'],
+    extDarkThemes: ['aurora-boreal', 'carbon-lime', 'cyber-holo', 'logistics-radar', 'volcano-embers'],
     get validThemes() {
         return [...this.originalThemes, ...this.extThemes];
     },
